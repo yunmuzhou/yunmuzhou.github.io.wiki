@@ -1,0 +1,1 @@
+ hexo new page categories
